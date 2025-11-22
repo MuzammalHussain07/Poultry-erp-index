@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Poultry ERP – Demo Overview</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; padding:0; background:#f5f5f5; color:#333; }
+    header { background:#1363df; color:white; padding:20px; text-align:center; }
+    .container { padding:20px; max-width:900px; margin:auto; }
+    h2 { margin-top:40px; color:#1363df; }
+    .card { background:white; padding:20px; border-radius:12px; margin:20px 0; box-shadow:0 4px 10px rgba(0,0,0,0.1); }
+    .demo-box { background:#e8f0fe; padding:15px; border-radius:10px; margin-top:10px; border-left:4px solid #1363df;}    
+    .btn { background:#1363df; color:white; padding:10px 18px; border-radius:8px; text-decoration:none; display:inline-block; margin-top:15px; }
+    .anim { animation: fadeInUp 0.8s ease; }
+    @keyframes fadeInUp { from { opacity:0; transform:translateY(20px);} to { opacity:1; transform:translateY(0);} }
+    pre { background:#222; color:#0f0; padding:15px; border-radius:10px; overflow:auto; }
+  </style>
+</head>
+<body>
+<header>
+  <h1 class="anim">Poultry ERP – End‑to‑End Demo (Copy‑Paste Showcase)</h1>
+  <p class="anim">Farm Gate → Field App → Customer App → ERP Web → Super Admin SaaS</p>
+</header>
+
+<div class="container">
+
+  <h2>📌 Objective</h2>
+  <div class="card anim">
+    This single HTML file is a simple animated demo to help clients clearly understand the ERP ecosystem we will build. You can copy this file into a GitHub repository and show it to your client immediately.
+  </div>
+
+  <h2>🚀 System Workflow (Animated)</h2>
+  <div class="card anim">
+    <div class="demo-box">Field Staff App → QR Scan → Order & Collection → Auto‑Sync → Ledger Update</div>
+    <div class="demo-box">Customer App → Daily Orders → Live Ledger → UPI Payment → Notifications</div>
+    <div class="demo-box">Web ERP → Real‑time Sales/Stock/Collection Dashboard</div>
+    <div class="demo-box">Super Admin Panel → Create Companies → Manage Roles → Branding</div>
+  </div>
+
+  <h2>📱 Sample Screens (Mock Animation)</h2>
+  <div class="card anim">
+    <p>Below are animated UI examples (not real apps, just visual demo):</p>
+
+    <div style="display:flex; gap:15px; flex-wrap:wrap;">
+      <div style="width:260px; background:white; border-radius:15px; padding:15px; box-shadow:0 4px 10px rgba(0,0,0,0.1); animation: fadeInUp 1s;">
+        <h3>Field Staff App</h3>
+        <ul>
+          <li>Offline Mode</li>
+          <li>QR Code Scan</li>
+          <li>Voice Notes</li>
+          <li>GPS Capture</li>
+        </ul>
+      </div>
+      <div style="width:260px; background:white; border-radius:15px; padding:15px; box-shadow:0 4px 10px rgba(0,0,0,0.1); animation: fadeInUp 1.2s;">
+        <h3>Customer App</h3>
+        <ul>
+          <li>Place Orders</li>
+          <li>Live Ledger</li>
+          <li>UPI/QR Pay</li>
+          <li>Push Alerts</li>
+        </ul>
+      </div>
+      <div style="width:260px; background:white; border-radius:15px; padding:15px; box-shadow:0 4px 10px rgba(0,0,0,0.1); animation: fadeInUp 1.4s;">
+        <h3>Web ERP</h3>
+        <ul>
+          <li>Stock Dashboard</li>
+          <li>P&L Reports</li>
+          <li>CRM Tracking</li>
+          <li>Multi‑User Roles</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <h2>🛠️ Example API (Working Demo Code)</h2>
+  <div class="card anim">
+    <p>This is a simple working example of how the ERP backend handles order creation:</p>
+    <pre>
+// POST /api/orders
+{
+  "customer_id": 12,
+  "items": [
+    { "product_id": 3, "qty": 25, "rate": 112 }
+  ],
+  "gps": {
+    "lat": 10.993,
+    "lng": 78.112
+  },
+  "voice_note_url": "https://sample-bucket/voice123.m4a"
+}
+    </pre>
+  </div>
+
+  <h2>⚙️ Project Milestones</h2>
+  <div class="card anim">
+    <ul>
+      <li><strong>Week 1–2:</strong> UI/UX + API Base</li>
+      <li><strong>Week 3–4:</strong> Field Staff App MVP</li>
+      <li><strong>Week 5–6:</strong> Customer App MVP</li>
+      <li><strong>Week 7–8:</strong> ERP Web + Sync + Reports (MVP Delivery)</li>
+      <li><strong>Week 9–16:</strong> Full Release + SaaS Panel + Automation</li>
+    </ul>
+  </div>
+
+  <h2>📤 GitHub Instructions (For Your Client)</h2>
+  <div class="card anim">
+    <ol>
+      <li>Create a GitHub repo named <strong>poultry-erp-demo</strong>.</li>
+      <li>Create a new file named <strong>index.html</strong>.</li>
+      <li>Paste all the code from this file.</li>
+      <li>Commit → Share GitHub link with your client.</li>
+    </ol>
+    <a class="btn" href="#">Copy Now</a>
+  </div>
+
+</div>
+
+</body>
+</html>
